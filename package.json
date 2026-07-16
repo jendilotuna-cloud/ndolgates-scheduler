@@ -4,6 +4,6 @@
   "private": true,
   "description": "Server terjadwal (Vercel) untuk upload otomatis Instagram, Facebook, dan YouTube tanpa laptop menyala 24 jam.",
   "dependencies": {
-    "@vercel/blob": "^1.1.1"
+    "@vercel/blob": "^2.4.0"
   }
 }
